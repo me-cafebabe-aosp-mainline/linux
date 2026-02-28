@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: GPL-2.0
+
+/dts-v1/;
+#include "sdm710-xiaomi-pyxis.dts"
+
+/ {
+	model = "Xiaomi Mi CC 9 Meitu Edition (xiaomi-vela)";
+	qcom,board-id = <38 0>;
+};
