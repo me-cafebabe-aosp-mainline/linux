@@ -563,6 +563,8 @@ static int qcom_smsm_probe(struct platform_device *pdev)
 	for (id = 0; id < smsm->num_hosts; id++) {
 		/* Try using mbox interface first, otherwise fall back to syscon */
 		ret = smsm_parse_mbox(smsm, id);
+		if (ret == -EPROBE_DEFER)
+			goto out_put;
 		if (!ret)
 			continue;
 
